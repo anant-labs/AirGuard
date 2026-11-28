@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | AirGuard</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="index.html" data-root="">
+  <main>
+    <h1 id="welcome">Welcome</h1>
+    <p class="sub">Don't just monitor the air. Understand your exposure.</p>
+    <p class="notice">All values on this page are <b>sample data</b>, not live measurements.</p>
+    <div class="hero panel">
+      <div class="bignum" id="aqiBox"><span id="aqiNumber"></span><small>Indian AQI</small></div>
+      <div>
+        <span class="badge" id="levelName"></span>
+        <p id="levelDesc" style="margin:8px 0"></p>
+        <p class="sub" id="meta"></p>
+        <p style="margin-top:8px"><b>Advice:</b> <span id="advice"></span></p>
+      </div>
+    </div>
+
+    <div class="grid g3">
+      <section class="panel">
+        <h2>Pollutants (share of daily standard)</h2>
+        <div id="pollutants"></div>
+      </section>
+      <div class="grid">
+        <section class="panel">
+          <h2>Personal Exposure Score</h2>
+          <p id="expPreview" class="sub"></p>
+          <p class="links"><a href="pages/exposure.html">Calculate my score</a></p>
+        </section>
+        <section class="panel">
+          <h2>Cleaner upcoming window</h2>
+          <p id="bestPreview"></p>
+          <p class="links"><a href="pages/forecast.html">See hourly view</a></p>
+        </section>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>AQI over the last 7 days</h2>
+      <div class="chartbox"><canvas id="trendChart"></canvas></div>
+    </section>
+
+    <p class="links">
+      <a href="pages/aqi.html">AQI Overview</a>
+      <a href="pages/analytics.html">Analytics</a>
+      <a href="pages/advisory.html">Health advisory</a>
+    </p>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script>window.Chart || document.write('<script src="js/vendor/chart.umd.js"><\/script>');</script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/aqi.js"></script>
+</body>
+</html>
