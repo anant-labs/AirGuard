@@ -45,6 +45,16 @@ The Personal Exposure Score is a simple demonstration formula. It adds points fo
 - `tests/` - automated tests and screenshot script
 - `documentation/` - report, design diagrams, testing report, slides, screenshots, dataset
 
+## Project Links and Resources
+
+- [Live Website](https://anant-labs.github.io/AirGuard/)
+- [Project Report](./documentation/Project_Report.pdf)
+- [Project Presentation](./documentation/Project_Presentation.pdf)
+- [Complete Documentation](./documentation/)
+- [Project Demonstration Video](https://youtu.be/N5EtAV3PS5U)
+- [Project Blog](https://medium.com/@anantmathur1070/airguard-a-step-towards-healthier-lives-and-cleaner-cities-1c4e6e77399f)
+
+
 ## Possible next steps
 
 A later version could connect to a reliable AQI API, show the source and timestamp of each reading, and replace the sample hourly pattern with a properly evaluated forecasting method.
