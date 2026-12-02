@@ -1,0 +1,76 @@
+@media (max-width: 900px) {
+  .g2,
+  .g3,
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 20;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .topbar {
+    padding: 10px 14px;
+  }
+
+  main {
+    padding: 14px;
+  }
+
+  .tag {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .panel {
+    padding: 14px;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .topbar select {
+    max-width: 130px;
+  }
+
+  .chartbox {
+    height: 230px;
+  }
+
+  .seg {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .seg button {
+    flex: 1 1 auto;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .prow {
+    grid-template-columns: 56px 1fr 90px;
+  }
+
+  .prow.wide {
+    grid-template-columns: 110px 1fr 50px;
+  }
+
+  .bignum {
+    width: 135px;
+    height: 135px;
+  }
+}
